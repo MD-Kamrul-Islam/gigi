@@ -49,6 +49,13 @@ sources:
     path_prefix: ""
     blocked_prefixes: []
     max_pages: 500
+
+  - label: ISU HR Student
+    start_url: https://hr.illinoisstate.edu/student/
+    allowed_domain: hr.illinoisstate.edu/student
+    path_prefix: ""
+    blocked_prefixes: []
+    max_pages: 500
   # ---------------------------------------------------------------------------
   # EXAMPLES -- delete the leading "#" to switch one on, then re-ingest.
   # Always set max_pages so one new site can't blow up crawl time or cost.
