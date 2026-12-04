@@ -51,8 +51,8 @@ sources:
     max_pages: 500
 
   - label: ISU HR Student
-    start_url: https://hr.illinoisstate.edu/student/
-    allowed_domain: hr.illinoisstate.edu/student
+    start_url: https://hr.illinoisstate.edu/
+    allowed_domain: hr.illinoisstate.edu
     path_prefix: ""
     blocked_prefixes: []
     max_pages: 500
